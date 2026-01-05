@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofoliu - Eric-Alexandru Toboș</title>
+    <style>
+        /* Aici este stilizarea (Design-ul plăcut - Cerința I) */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        nav ul {
+            padding: 0;
+            list-style: none;
+            text-align: center;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+        /* Cerința II - 4 Link-uri interne */
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px;
+            background: #fff;
+            margin-top: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .section-title {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        .profile-img {
+            max-width: 200px;
+            border-radius: 50%;
+            display: block;
+            margin: 20px auto;
+            border: 5px solid #3498db;
+        }
+        .source-text {
+            font-size: 0.8rem;
+            color: #777;
+            text-align: center;
+            font-style: italic;
+        }
+        .btn {
+            display: inline-block;
+            background: #3498db;
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+        .btn:hover {
+            background: #2980b9;
+        }
+        /* Formular de contact */
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        /* Cerința II - 4 Link-uri externe */
+        .external-links a {
+            color: #3498db;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Eric-Alexandru Toboș</h1>
+        <p>Student @ ASE - Relații Economice Internaționale</p>
+        
+        <nav>
+            <ul>
+                <li><a href="#acasa">Acasă</a></li>
+                <li><a href="#despre">Despre Mine</a></li>
+                <li><a href="#cv">CV & Competențe</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="acasa" class="container">
+        <h2 class="section-title">Bun venit</h2>
+        <p>Acesta este portofoliul meu personal realizat pentru proiectul de la facultate.</p>
+        <img src="poza_profil.jpg" alt="Eric Tobos" class="profile-img">
+        <p class="source-text">Sursă foto: Arhivă personală</p>
+    </div>
+
+    <div id="despre" class="container">
+        <h2 class="section-title">Despre Mine</h2>
+        <p>Sunt student la Facultatea de Relații Economice Internaționale din cadrul Academiei de Studii Economice din București. Sunt motivat, dedicat excelenței profesionale și gata să folosesc inițiativa mea pentru a aduce o contribuție semnificativă echipei.</p>
+        
+        <h3>Voluntariat</h3>
+        <p>Sunt membru junior HR și Sales în cadrul <strong>ASER</strong> (București).</p>
+        
+        <img src="ase_building.jpg" alt="ASE Bucuresti" style="width:100%; max-width:600px; display:block; margin: 20px auto;">
+        <p class="source-text">Sursă foto: ase.ro (Site oficial)</p>
+    </div>
+
+    <div id="cv" class="container">
+        <h2 class="section-title">CV & Competențe</h2>
+        <p>Mai jos puteți regăsi detaliile despre parcursul meu profesional și academic.</p>
+        
+        <ul>
+            <li><strong>Limbi Străine:</strong> Engleză (B2), Română (Nativ)</li>
+            <li><strong>Competențe Digitale:</strong> Microsoft Office (Word, Excel, PowerPoint), Social Media.</li>
+            <li><strong>Permis de conducere:</strong> Categoriile AM, B1, B.</li>
+        </ul>
+
+        <div style="text-align: center; margin-top: 30px;">
+            <h3>Curriculum Vitae</h3>
+            <p>Pentru varianta completă în format Europass, apăsați butonul de mai jos:</p>
+            <a href="CV_Eric_Tobos.pdf" class="btn" download>Descarcă CV-ul meu (PDF)</a>
+            <br><br>
+            <small>Format: Europass</small>
+        </div>
+    </div>
+
+    <div id="contact" class="container">
+        <h2 class="section-title">Contact</h2>
+        <p>Aveți o întrebare? Folosiți formularul de mai jos pentru a-mi trimite un email.</p>
+        
+        <form action="mailto:erictobos@gmail.com" method="post" enctype="text/plain">
+            <label>Numele dumneavoastră:</label>
+            <input type="text" name="nume" placeholder="Nume..." required>
+            
+            <label>Email:</label>
+            <input type="email" name="email" placeholder="Email..." required>
+            
+            <label>Mesaj:</label>
+            <textarea name="mesaj" rows="5" placeholder="Scrieți mesajul aici..."></textarea>
+            
+            <button type="submit" class="btn">Trimite Mesaj</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>Copyright &copy; 2024 Eric-Alexandru Toboș</p>
+        
+        <div class="external-links">
+            <p>Link-uri utile:</p>
+            <a href="https://www.ase.ro" target="_blank">Facultatea ASE</a> |
+            <a href="https://aser.ro" target="_blank">ASER București</a> |
+            <a href="https://europa.eu/europass/ro" target="_blank">Europass</a> |
+            <a href="https://www.instagram.com" target="_blank">Instagram</a>
+        </div>
+    </footer>
+
+</body>
+</html>
